@@ -1,0 +1,13 @@
+{
+  "source": "A",
+  "fps": [24, 1],
+  "ranges": [[96, 192], [0, 96], [288, 576]],
+  "captions": [
+    [0, 96, "I always do this before I open the glue."],
+    [96, 192, "This shelf used to rock every time I set it down."],
+    [192, 288, "I bought these clamps years ago."],
+    [288, 384, "Now I fit the pieces together dry and check the corners."],
+    [384, 480, "See the gap? I can still fix it."],
+    [480, 576, "Once the glue sets, that choice is gone."]
+  ]
+}
