@@ -1,12 +1,22 @@
 # AI video editing workflow
 
+## Copy this setup prompt
+
+Paste this into your AI editing chat.
+
+```text
+Set up Ty Walls’s AI Video Editing Workflow for me from https://github.com/tyatlocalbzz/ai-video-editing-workflow. Use the tools available to do the setup yourself.
+
+Download the full kit and keep the examples. Read README.md and ai-video-editing/SKILL.md. Install the complete ai-video-editing folder as one skill, with its eight production stages and tools intact. If this environment uses project instructions, connect my workspace to the skill there. Preserve my existing instructions, edits, and client settings. If you need my help, ask for the one action that will unblock you.
+
+Test it the way I’ll actually use it. First, use the included practice transcript to choose an opening shot and tell me in one sentence why you chose it. Then follow the tool guide to render the bundled practice cut in a new folder. Give me the clean and styled videos so I can play them. If rendering is unavailable, run the caption example if you can and tell me exactly what worked.
+
+Finish by telling me where the workflow is available, the exact phrase I can use to start it next time, and which capabilities you verified on this machine: reading local footage, rendering video, and controlling Premiere. Distinguish a tool being installed from actually using it successfully.
+
+Then ask me which client and video I want to start with. Use that project’s client profile, or help me create one from my existing brief.
+```
+
 Give your AI a shoot, an audience and a place to start. It can find worthwhile moments, build a source-linked edit plan, and help you and an editor keep working on the same cut. The workflow covers both Premiere Pro and edits built with code. Start at whichever step your project has reached.
-
-## Set it up for your client
-
-Download the full repository or open it in your AI workspace. Ask your AI:
-
-> Read ai-video-editing/SKILL.md and set up the complete ai-video-editing folder for this project. Use our existing client brief to fill in a project-local client profile. Check which media tools and editing applications you can actually use. Run the sample render if the dependencies are available. Tell me where the outputs are and which step we can start with on my footage.
 
 The [workflow map](ai-video-editing/SKILL.md) opens eight production skills. Start at the stage your assignment needs. Set sources, voice, formats, approved graphics, review owners and delivery destinations in [one client profile](ai-video-editing/templates/client-profile.md). Keep the complete folder together when installing or updating. Leave client profiles and actual edits in your own project folder.
 
