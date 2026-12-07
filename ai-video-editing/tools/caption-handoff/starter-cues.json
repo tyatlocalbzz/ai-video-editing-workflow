@@ -1,0 +1,19 @@
+{
+  "sequenceName": "Video sequence",
+  "cutRevision": "Picture v01",
+  "sequenceStartTimecode": "00:00:00:00",
+  "startFrame": 0,
+  "durationFrames": 120,
+  "cues": [
+    {
+      "startFrame": 6,
+      "endFrame": 54,
+      "text": "First reviewed *phrase*."
+    },
+    {
+      "startFrame": 61,
+      "endFrame": 112,
+      "text": "Second reviewed phrase."
+    }
+  ]
+}

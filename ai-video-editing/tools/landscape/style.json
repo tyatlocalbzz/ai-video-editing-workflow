@@ -1,0 +1,15 @@
+{
+  "size_at_1080": 28,
+  "baseline_at_1080": 464,
+  "max_words": 5,
+  "max_characters": 32,
+  "max_duration_seconds": 1.8,
+  "pause_seconds": 0.19,
+  "tail_frames": 1,
+  "speaker_side_source_seconds": [
+    0,
+    0
+  ],
+  "speaker_side_center": 640,
+  "emphasis": []
+}

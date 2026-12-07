@@ -1,0 +1,25 @@
+# Story coverage and finishing
+
+Use the relevant section for library/story review, multi-scene assembly, or color matching. Extend the existing footage map and edit notes; keep the assignment's scope and settled choices.
+
+## Story coverage and pacing
+
+For each candidate story, connect its viewer takeaway and strongest complete dialogue/action to original source ranges. Separate stories supported now from stories that need future recording or observation. Check known prior releases before calling a topic new; a published title alone does not establish which passages were used.
+
+Assess coverage against the proposed retained dialogue, not the whole recording. Record usable on-camera ranges, ranges requiring replacement picture, verified supporting shots and remaining gaps. When useful for comparison, give durations or approximate proportions for those categories with the denominator and review method. Keep unreviewed picture separate from confirmed missing picture. If only transcripts or sampled frames were inspected, label the estimate provisional; do not imply that sync, movement or sustained visual usability was verified. An audio-led story can be strong even with little usable speaker picture.
+
+Review B-roll for usable motion, composition, focus, exposure, action completion and location sound. Mark the best exact windows, meaningful alternates and rejected or unreviewed ranges, with what each actually shows. Distinguish literal evidence of the same event from contextual or atmospheric footage. Track reuse by source range in the assembly: favor different actions, scales and moments over repeated shots or crops of the same moment. Repetition can serve a deliberate return or motif; explain its purpose when it is otherwise likely to feel accidental.
+
+For one long film, order scenes by what the viewer needs to understand and experience next. Combine overlapping explanations and keep worthwhile unused stories in Selects. Dates and chapter titles can orient the viewer, but do not by themselves create a continuous story.
+
+Review the boundaries between scenes as well as the scenes themselves. Identify what finishes the outgoing thought, what motivates the next scene, and what picture and sound carry the change. Use an action completing, a reaction, a quiet environmental shot, a held image, or a sound bridge where the material supports it. Let some passages breathe without dialogue. Choose their duration by watching and listening in context rather than inserting a fixed pause at every chapter. Preserve place and time relationships, including when ambience comes from another moment. Avoid stretching a weak shot or repeating coverage just to fill an audio gap.
+
+## Efficient color matching
+
+1. **Establish the image pipeline first.** Inspect source color metadata, interpretation, sequence working/output space and the actual export. Resolve log/HLG/HDR interpretation and tone mapping before compensating with contrast or exposure. Preserve originals and the previous native checkpoint. Do not infer the input transform from a washed-out appearance alone.
+2. **Choose representative references.** Group shots by camera, recording profile and lighting situation, splitting groups when the light changes materially. Establish the requested look on representative shots and check a short native export when the pipeline or treatment is uncertain. Preserve the approved look; technical matching should not quietly redesign it.
+3. **Apply a shared starting point, then handle exceptions.** Match exposure, white balance and tonal relationships before refining the creative treatment. Inspect each visible interval and its neighboring cuts. Reuse a correction only where the source warrants it; use shot-specific changes or keyframes for changing light. Fog, flare, shade and direct sun need not have identical density. An already suitable color-managed image may need no added effect.
+4. **Review efficiently and honestly.** Use comparison frames and scopes to find outliers, sampling within shots with changing exposure and across cut boundaries. Inspect suspect skin, sky, shadow and highlight areas at useful size. Check moving passages for flicker, exposure ramps, noise and artifacts; stills cannot establish these. Batch settled adjustments before the full export rather than rerendering the entire film for every trial.
+5. **Verify the saved result.** Read back the native changes and compare source ranges, timing, audio and unrelated sequences with the preserved checkpoint. Inspect the matching export in its delivery color space. Record which intervals were corrected, retained after review, or deferred, and distinguish effect-placement counts from visible-interval counts. Do not claim every clip was individually graded merely because all footage passed through color management.
+
+The creative look belongs to the client and assignment. For example, a requested softer cinematic treatment may favor gentle tonal transitions and readable shadows; it is not a universal preset. Color review, full audiovisual review, export verification and delivery remain separate outcomes tied to the exact version.

@@ -2,6 +2,16 @@
 
 Give your AI a shoot, an audience and a place to start. It can find worthwhile moments, build a source-linked edit plan, and help you and an editor keep working on the same cut. The workflow covers both Premiere Pro and edits built with code. Start at whichever step your project has reached.
 
+## Set it up for your client
+
+Download the full repository or open it in your AI workspace. Ask your AI:
+
+> Read ai-video-editing/SKILL.md and set up the complete ai-video-editing folder for this project. Use our existing client brief to fill in a project-local client profile. Check which media tools and editing applications you can actually use. Run the sample render if the dependencies are available. Tell me where the outputs are and which step we can start with on my footage.
+
+The [workflow map](ai-video-editing/SKILL.md) opens eight production skills. Start at the stage your assignment needs. Set sources, voice, formats, approved graphics, review owners and delivery destinations in [one client profile](ai-video-editing/templates/client-profile.md). Keep the complete folder together when installing or updating. Leave client profiles and actual edits in your own project folder.
+
+For a playable example, [render the practice cut](ai-video-editing/references/tool-guide.md#run-a-neutral-picture-test). For a text-only first run, try the exercise below.
+
 ## Try it in five minutes
 
 Download this repository using **Code → Download ZIP** and unzip it. Open the folder in your AI workspace, or attach [the skill](ai-video-editing/SKILL.md), [the editorial notes](ai-video-editing/references/editorial.md) and [the sample transcript](example/source.md) to a chat. Paste this:
@@ -25,3 +35,9 @@ Compare the result with [one worked cut](example/worked-cut.md). Another order c
 | A cut ready for another editor | [Review and handoff](ai-video-editing/references/handoff.md) | A playable version, dependencies and a clear return point |
 
 You’re welcome to use and adapt this material in your own editing workflow.
+
+## Production tools
+
+The kit includes waveform matching, a verified source-package builder, clean and styled portrait and landscape rendering, source-timed overlays, a Premiere caption handoff, and frame comparison. The [tool guide](ai-video-editing/references/tool-guide.md) lists the supported formats, dependencies and commands. The stage skills also work with an editor's existing tools. Use the client's approved font files and treatments when a format already has a look.
+
+To run the media examples in a dedicated Python environment, install Pillow, NumPy and SciPy there (`python -m pip install Pillow numpy scipy`). Install FFmpeg and FFprobe on the host and make both available on PATH. Keep the checkout for the demos if the installed skill directory contains only the skill itself.

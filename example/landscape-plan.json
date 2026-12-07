@@ -1,0 +1,8 @@
+{
+  "fps": "30",
+  "absolute_parent_start": 0,
+  "retained": [
+    {"start": 0, "end": 1, "crop": "wide", "note": "Setup"},
+    {"start": 2, "end": 4, "crop": "wide", "note": "Result"}
+  ]
+}

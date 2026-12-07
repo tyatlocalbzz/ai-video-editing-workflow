@@ -1,14 +1,21 @@
 ---
 name: ai-video-editing
-description: Turn a shoot or existing video revision into source-linked selects, a story edit, an editable Premiere or coded revision, and an editor handoff. Use the stage relevant to the user's assignment.
+description: Run a client-configured video production workflow from shoot planning and verified intake through source review, editorial selection, native Premiere or coded editing, exact-version review and editor handoff. Resume at the requested stage.
 ---
 
 # AI video editing
 
-Find the latest assignment, target viewer, intended takeaway, source location, current cut and requested deliverable. Respect the requested stopping point. Read the brief and existing project decisions before asking for missing information. Where a tool or source is unavailable, make the next useful artifact you can verify and state what it is.
+Read the current assignment and the project's client profile. Use the latest human revision. Identify the viewer, the moment they should remember, the exact source or editable cut, and what the user wants back. On a first job, use [the client profile template](templates/client-profile.md) to capture what is already known. Keep client settings in the project so switching clients cannot silently carry over a prior brand or destination.
 
-1. For planning, ingest, source understanding or story selection, use [editorial](references/editorial.md). Start with the viewer and what the recordings actually support. Carry the source ID, clock and in/out points with every chosen beat.
-2. For a new cut or a revision, use [execution](references/execution.md). Match the requested editing environment. Preserve the reviewed version. Keep the story, original media and editable finishing inputs recoverable.
-3. For exact-version review, finishing or editor return, use [handoff](references/handoff.md). Record what was seen and heard on the delivered version and what still needs someone else's judgment.
+| What the assignment needs | Open this skill | Carry forward |
+| --- | --- | --- |
+| Plan a shoot | [Video planning](stages/video-planning/SKILL.md) | Promise, viewer, evidence and capture needs |
+| Receive footage | [Recording intake](stages/footage-ingest/SKILL.md) | Source IDs, clocks, verified copies and missing devices |
+| Understand the shoot | [Footage understanding](stages/footage-understanding/SKILL.md) | What was seen and heard, where, and with what confidence |
+| Choose and shape a story | [Editorial](stages/standalone-clip-editing/SKILL.md) | Selects, sections, proposed coverage and a story checkpoint |
+| Work in Premiere | [Premiere execution](stages/premiere-edit-execution/SKILL.md) | Saved project and sequence, readback and playback evidence |
+| Work outside a native editor | [Code execution](stages/code-edit-execution/SKILL.md) | Editable ranges, cues, overlays, clean/styled outputs |
+| Review, finish or return a cut | [Review and handoff](stages/review-handoff-delivery/SKILL.md) | Exact preview, dependencies, decision and next owner |
+| Track evidence at any stage | [Production records](stages/production-database/SKILL.md) | Actual source use, revision, checks and approval history |
 
-Keep the project's existing record current. A single note works: title and version, editable project or plan, matching review file, source evidence for changed beats, decision, checks performed, and next owner/action. Update that record when work changes hands. Use the client's own visual system, storage and approval route.
+Use only the stages the assignment needs. Open [the tool guide](references/tool-guide.md) when executing. Prefer the client's working renderer, review system and accepted styles when available. The bundled treatments are options. Match your claims to what the host can actually read, run, see and hear.

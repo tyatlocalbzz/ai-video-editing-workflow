@@ -1,0 +1,10 @@
+{
+  "id": "teaching-portrait-v1",
+  "hook": "tools/hook/hook.py",
+  "captions": "tools/caption/caption_style.py",
+  "reference_width": 1080,
+  "hook_top": 180,
+  "hook_max_width": 954,
+  "caption_baseline": 1220,
+  "caption_size": 57
+}

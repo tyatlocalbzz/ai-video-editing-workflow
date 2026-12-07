@@ -1,0 +1,5 @@
+{
+  "fps": "30", "source": "generated-test-source", "coverage": [[0, 150]],
+  "words": [[4, 14, "Compare", false], [16, 25, "these.", false],
+            [68, 85, "Then", false], [88, 103, "decide.", false]]
+}
