@@ -9,3 +9,5 @@
 - Next action, owner and return location
 
 Append a dated checkpoint to the existing record when the cut changes hands. Record release or publication only when observed.
+
+Use the private [editing history](../stages/production-database/SKILL.md#editing-decisions) for dated decisions and their evidence. Keep it separate from any shared copy.

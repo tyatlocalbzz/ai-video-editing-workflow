@@ -7,6 +7,14 @@ description: Build a source-linked understanding of recorded footage before edit
 
 Create a factual map of what the recorded material contains. [Recording Intake](../footage-ingest/SKILL.md) provides the media inventory, transcripts, sampling and sync evidence. [Editorial](../standalone-clip-editing/SKILL.md) uses the map to choose the story and build Selects. Use the existing shoot overview or footage map and reuse verified observations.
 
+## Examine the recording directly
+
+When available and permitted, use the host's native video and audio understanding first for creative judgments. Choose how to explore the recording based on the question. Choose the frame rate and level of detail for each passage. When the host offers video understanding, request synchronized picture and audio for relevant intervals and follow continuation pages. Use transcripts and indexes to navigate, stills to inspect detail, and waveforms and scopes to measure. Respect offline restrictions. For unsupported media, use an authorized, time-mapped preview with the intended audio, preserving the original and channel mapping.
+
+Explore the action with sound, including quiet clips, unexpected reactions and what happens before and after a promising line. Revisit short windows at greater detail for quick movement, speaker changes, joins or doubtful matches. Listen separately to recorder-only spans and compare the intended mic with camera sound where relevant. For a full review, account for each source and follow all pages or contiguous intervals. Verify what audio and picture actually arrived for each range. Retry missing portions where possible. A sparse overview with complete audio is still sampled picture. Never infer continuous playback, silence, identity or precise sync from a tool label, time span or successful decode.
+
+Record consequential findings and limits in the [job history](../production-database/SKILL.md#editing-decisions). If direct access fails, use the available evidence and identify the smallest remaining check.
+
 ## Review sources in scope
 
 - Start from the actual source inventory and producer debrief. Use the [ingest coverage summary](../footage-ingest/references/intake.md) when available. Confirm the file clock and check that a locator fits the original duration. The debrief, recap, and transcript are leads. Keep their clocks distinct from the original footage. Read around transcript hits for context and check consequential claims or quotes against the recorded passage.

@@ -6,6 +6,8 @@ description: Apply approved video-edit decisions in the assigned editing applica
 
 # Edit Execution
 
+Review an exact native render or verified sequence preview with its intended mix. Check motion, visible speech, level changes and transitions against adjacent shots. Use waveform anchors and frame stepping for precise sync. Label any proxy or substitute mix and verify the native result separately. Use [direct review](../footage-understanding/SKILL.md#examine-the-recording-directly) where supported. Record material findings and decisions in the [job history](../production-database/SKILL.md#editing-decisions).
+
 Start with the current approved change or [editorial plan](../standalone-clip-editing/SKILL.md). In the native editor identify the actual project and exact sequence/version, selected source and sequence clocks, intended changes and what must stay intact. Preserve originals and issued revisions. Editorial choices within delegated scope can be resolved with Editorial before resuming execution.
 
 1. Select a supported native operation or verified interchange route. Match the actual app, build, platform and shortcuts. For Premiere use the [native execution procedures](references/premiere.md), including guarded seeks, track state, native readback, synced sources and audio cleanup.

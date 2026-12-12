@@ -25,6 +25,14 @@ Use original-file IDs, in/out, clock and reviewed intervals. For a new shoot rev
 
 When adapting a supplied reference, preserve the selected elements and compare corresponding beats on the actual draft. Carry the approved differences, which layers are essential and one representative proof if needed. Check audience context and source truth before applying a treatment across the cut.
 
+## Review your own assembly
+
+For source selection, consider a complete action, an exchange, a quiet visual, or an unexpected sound even if the transcript is empty. For a full edit, check the assembled sequence for accidental reuse of the same source span.
+
+Before handing over a playable cut, use [direct audiovisual review](../footage-understanding/SKILL.md#examine-the-recording-directly) on that version. First describe what an unfamiliar viewer would take away. Then compare it with the brief. Find where attention drifts, a line loses context, a picture contradicts the words, music hides a quiet reply or the ending fails to pay off. Check the action and reaction on both sides of the cut. A single held shot, natural sound, text or a silent sequence can carry a beat.
+
+Where a choice matters, compare a short alternative at comparable listening levels. When editing is authorized, correct supported weaknesses within scope and recheck changed joins and downstream effects. For review only, leave the cut intact. Save significant decisions, observed results and questions in the [job history](../production-database/SKILL.md#editing-decisions). This pass leaves human review and approval with the assigned person.
+
 ## Review the first story assembly with a person
 
 Have the assigned person watch and listen to the exact playable first assembly at normal speed before locking a new or substantially restructured story. Point to the few listening decisions that could change the cut, such as an ambient-only beat, a dialogue join, or a sound bridge. Transcript text, waveform peaks and passing audio meters locate or diagnose passages. Claims about how a join, ambient bed or heard line sounds require actual listening at that passage. Mark **Story review pending** until the reviewer has listened and record who, which version and what they decided. Use the existing [review route](../review-handoff-delivery/SKILL.md).

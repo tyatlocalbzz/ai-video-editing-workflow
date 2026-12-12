@@ -6,6 +6,8 @@ description: Prepare exact-version video review, editable editor handoffs and re
 
 # Review, Handoff & Delivery
 
+Review the exact receiving version. Account for picture and sound coverage separately. Report missing ranges, sampled frames, listening, automated checks, actual normal-speed playback and human approval distinctly. Recheck revised passages in context. Keep the private decision history out of the recipient package. Use [direct review](../footage-understanding/SKILL.md#examine-the-recording-directly) where supported. Record material findings and decisions in the [job history](../production-database/SKILL.md#editing-decisions).
+
 Use the existing assignment, current client routing and exact saved version. Each checkpoint has a version, evidence, next owner and remaining decision.
 
 ## Review a cut

@@ -6,6 +6,8 @@ description: Plan a video or shoot from the current client assignment. Use for a
 
 # Video Planning & Shoot Prep
 
+For a returning shoot, check the previous job history for unresolved coverage, sound or story gaps. Confirm consequential details against current sources before planning a pickup. Record material findings and decisions in the [job history](../production-database/SKILL.md#editing-decisions).
+
 Recover the current client plan, assignment, owner and existing decisions. Work in the existing shoot brief or assignment. Choose the minimum information needed for someone to capture the intended piece:
 
 - Intended viewer, their situation, where they will encounter the piece, and what to understand, feel or do afterward.

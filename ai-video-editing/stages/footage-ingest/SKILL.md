@@ -6,6 +6,8 @@ description: Prepare a verified source package after a recording. Use for shoot 
 
 # Recording Intake
 
+Preserve access to the original recordings and track identities for direct review. Reuse time-mapped previews where needed. Missing transcripts and silent clips remain in scope. A generated preview alone establishes no listening or motion review. Record material findings and decisions in the [job history](../production-database/SKILL.md#editing-decisions).
+
 Start from the existing shoot or planned recording, supplied sources and short producer debrief. Resolve the client, date and actual source locations using the active workspace and client configuration. Reuse verified work and existing identifiers. Use the producer debrief to reconcile expected and supplied media.
 
 1. Inventory every supplied card, camera, recorder, microphone and other source in scope. Record what was expected, received, missing or inaccessible. Verify preserved originals and each authorized copy or delivery location separately. Keep original names, source clocks and prior evidence.

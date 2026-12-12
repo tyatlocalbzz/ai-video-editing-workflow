@@ -2,6 +2,8 @@
 
 Use tools from the complete skill folder. For command examples below, start at the repository root. Use Python 3.10+, FFmpeg and FFprobe on PATH. The portrait and caption renderers need Pillow. Waveform matching also uses NumPy and SciPy. Install optional Python packages in a project virtual environment. Basic planning, editorial review and the subtitle mapper have no media-tool dependency.
 
+Use the host’s [video and audio understanding](../stages/footage-understanding/SKILL.md#examine-the-recording-directly) for editorial review. Test with an authorized short passage. Verify both a visible change and an audible event before relying on joint review. Use [the decision log](../stages/production-database/SKILL.md#editing-decisions) to record results and gaps.
+
 | Need | Tool and operating limits |
 | --- | --- |
 | Match a camera and separate recorder | [Shoot audio](../stages/footage-ingest/scripts/shoot_audio.py) accepts a camera/recorder inventory and a new job directory. Start with `--match-only`. Inspect the anchors and unresolved matches. The remux path verifies packet and decoded sample hashes and preserves separate originals. |

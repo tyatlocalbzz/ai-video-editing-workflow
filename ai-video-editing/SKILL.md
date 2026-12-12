@@ -7,6 +7,8 @@ description: Run a client-configured video production workflow from shoot planni
 
 Read the current assignment and the project's client profile. Use the latest human revision. Identify the viewer, the moment they should remember, the exact source or editable cut, and what the user wants back. On a first job, use [the client profile template](templates/client-profile.md) to capture what is already known. Keep client settings in the project so switching clients cannot silently carry over a prior brand or destination.
 
+Prefer [direct video and audio review](stages/footage-understanding/SKILL.md#examine-the-recording-directly) for creative decisions when available. Run the [creative self-review](stages/standalone-clip-editing/SKILL.md#review-your-own-assembly) before presenting a draft. Keep [editing decisions](stages/production-database/SKILL.md#editing-decisions) in the private job record as work progresses.
+
 | What the assignment needs | Open this skill | Carry forward |
 | --- | --- | --- |
 | Plan a shoot | [Video planning](stages/video-planning/SKILL.md) | Promise, viewer, evidence and capture needs |
