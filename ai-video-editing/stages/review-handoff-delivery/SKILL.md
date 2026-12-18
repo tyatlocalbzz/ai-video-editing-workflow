@@ -12,6 +12,32 @@ Use the existing assignment, current client routing and exact saved version. Eac
 
 ## Review a cut
 
+### Blind belief review
+
+For a new or substantially recut story or teaching piece, test what the cut communicates before revealing the brief. Use a fresh, authorized reviewer who has not seen the target, notes or earlier explanation. Run this first for that reviewer, before any analytical passes. Keep the exact video including its in-frame hook, dialogue captions and sound. Withhold the separate cover, external title, post copy, intended belief, CTA notes and leading questions. For alternate versions of one story, only the first exposure is fresh for that reviewer. Use a neutral presentation inside the authorized workspace if the card gives the answer away. Do not contact anyone or expand access without authorization.
+
+For teaching, ask after one normal-speed watch, “Who is it for? What is the speaker saying? Which example do you remember? What would you think or do differently? Where did you get lost?” Save the reviewer’s own words before disclosing the brief. A reviewer with only text or stills can flag a wording gap. Leave the full blind viewing pending. If the reviewer already knows the goal, label the result a **self-check**. If playback or a fresh reviewer is unavailable, log the limitation and leave the blind review pending. Continue the authorized edit and review handoff.
+
+Only after saving the unprompted takeaway, ask “What do you remember seeing? What did it mean to you?” Save the answer separately before revealing the goal or showing alternatives. If the object stuck but its meaning did not, check the connection at the reveal. Preserve the original first response and distinguish viewer recall from an editor’s prediction.
+
+Compare the independent takeaway with the intended outcome and the source evidence. Mark **aligned**, **partial** or **different**, with the time where the evidence lands or the thread breaks. Accept a matching idea in different words. If only the post supplies the main point, find a recorded bridge, narrow the promise or identify a missing pickup. Treat the result as editorial evidence. Human approval and measured audience change remain separate.
+
+### Completion evidence
+
+Use the existing assignment and the exact export. Distinguish a story assembly, playable first cut, editorial review, fresh independent review and readiness for approval. Report each completed check separately. Only call the cut ready for approval after required playback, continuity, independent alignment, package and technical checks pass. Keep draft review available when checks are pending. Record actual approval, webhook acceptance, draft creation and verified publication separately. Never infer permission from a status.
+
+For code edits run `python3 scripts/check_review.py PLAN VIDEO` from this skill before claiming readiness. On a native timeline apply the same checks to markers and review evidence. Use existing plan fields or a temporary mapping. No additional tracking system. The checker reads evidence and runs signal checks when export_checks is supplied. It never certifies playback or sends anything.
+
+- Use integer timeline frames in `frames` (duration) and `joins` (all boundaries, including insert returns and split audio cuts). Put evidence in `review` with version, timebase, sha256 of the exact export, source_use, visual_decision, visual_test (“compared” or “no optional layer”) and open_issues (empty only after resolution).
+- Mark picture, sound, muted, continuity, meaning, packaging and technical “complete” only for checks actually done. Picture and sound require continuous normal-speed playback. In cuts, give each distinct internal frame one row with frame, visibility, awkwardness, decision and replayed (true after normal-speed playback). For audio_only true use “N/A” visibility. Verify adjacent one-frame boundaries in playback before setting single_frame_verified true on the earlier row. Preserve original grades alongside rechecks. Samples are provisional.
+- In blind, keep fresh and full_playback booleans, unaided response, separate picture recall and match. Present one anonymous clip at normal speed to a fresh authorized reviewer, collect the first answer before prompting for recall, then compare with the intended takeaway. No self-grading as independent. Preserve old evidence but invalidate grades and responses for a changed file until rechecked.
+
+### Automated export checks
+
+Follow the [export checks](references/export-checks.md) for each new review file. Compare optional stems against the mix. Check speaking, returning graphics, the final word and end hold in real playback. Keep checks that could not run visible. Verify the receiving file, access and link separately for the agreed platform. Keep all plans, metadata and review evidence private. Publish or change access only with authorization.
+
+### Review the assembly
+
 For a first assembly, use the [Editorial story review](../standalone-clip-editing/SKILL.md#review-the-first-story-assembly-with-a-person). Give the reviewer the proven playable version or exact saved sequence and a small set of specific decisions. Track what they watched and heard separately from export and technical checks. Record decisions and revision requests in the existing review thread. Verify permissions and playback as far as access permits.
 
 ## Hand an editable project to an editor or receive it back

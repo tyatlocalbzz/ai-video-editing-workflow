@@ -6,6 +6,10 @@ description: Find and register verified video production evidence in the existin
 
 # Production Records
 
+## Reuse and release history
+
+Index original ID, timebase and half-open source range per stream. Keep capture, actual review extent, story candidate, selection, edit version and published use as separate observations. Include audio-only ranges, overlays, crops, speed changes and proxy-to-original mapping. Search across prior jobs for overlaps before suggesting an unused moment. A second crop of the same frames counts as reuse. Mark verified available portions separately from unknown history and shots waiting on a pickup. Preserve exact destination evidence and publication date. Tie later stop, stay and act observations to the same release, cut decision and source ranges.
+
 Use the authorized client assignment and evidence store. Resolve the actual client, shoot, piece, sequence and revision IDs before searching or writing. Keep briefs, tasks and decisions in their owning system and originals, projects and exports in their established library. Reuse already verified work and reconcile contradictory versions or source IDs.
 
 ## Editing decisions

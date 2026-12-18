@@ -5,6 +5,8 @@ description: Build, revise and verify a video edit with code, source-timed cues 
 
 # Code-based edit execution
 
+Use the [planned opening treatment](../video-planning/SKILL.md#opening-hook-timing). For [dialogue-led edits](../standalone-clip-editing/references/dialogue-led.md), settle the story before the full finishing pass. Keep the source map, speech timing, music and returning graphics editable. Run the [export checks](../review-handoff-delivery/references/export-checks.md) against the exact new review file.
+
 Inspect the rendered file with its actual soundtrack, including the quietest words, crop in motion, caption changes and both sides of joins. Reopen the output after revisions. Use exact frame and waveform checks where timing matters. Use [direct review](../footage-understanding/SKILL.md#examine-the-recording-directly) where supported. Record material findings and decisions in the [job history](../production-database/SKILL.md#editing-decisions).
 
 Start from the current assignment and [Editorial](../standalone-clip-editing/SKILL.md). Recover the account, placement, audience, viewer takeaway, exact source/cut, stage and latest decisions. Use the client's local profile to resolve the format before picking fonts, hook, captions, sound or graphics. Carry explicit instructions first, then accepted cut and batch decisions, the matching client/format recipe, and finally shared defaults. An inspiration board is evidence for design research; a selected preset names its actual renderer and reference. If its dependency is missing, retrieve it or report the specific missing asset before substituting a look.

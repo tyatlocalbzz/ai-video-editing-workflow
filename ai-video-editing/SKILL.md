@@ -5,6 +5,8 @@ description: Run a client-configured video production workflow from shoot planni
 
 # AI video editing
 
+Preserve the speaker’s intended meaning, attribution and qualifications in every draft. If an edit, image or title would materially change the message, pause that passage and show the decision owner the source, concern and options before making it. Continue unaffected work. Permission to edit, share and publish are separate decisions.
+
 Read the current assignment and the project's client profile. Use the latest human revision. Identify the viewer, the moment they should remember, the exact source or editable cut, and what the user wants back. On a first job, use [the client profile template](templates/client-profile.md) to capture what is already known. Keep client settings in the project so switching clients cannot silently carry over a prior brand or destination.
 
 Prefer [direct video and audio review](stages/footage-understanding/SKILL.md#examine-the-recording-directly) for creative decisions when available. Run the [creative self-review](stages/standalone-clip-editing/SKILL.md#review-your-own-assembly) before presenting a draft. Keep [editing decisions](stages/production-database/SKILL.md#editing-decisions) in the private job record as work progresses.

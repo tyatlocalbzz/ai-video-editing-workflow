@@ -18,6 +18,8 @@ Then ask me which client and video I want to start with. Use that project’s cl
 
 Give your AI a shoot, an audience and a place to start. It can find worthwhile moments, build a source-linked edit plan, and help you and an editor keep working on the same cut. The workflow covers both Premiere Pro and edits built with code. Start at whichever step your project has reached.
 
+For a talking-head edit, try the [dialogue, graphics and sound pass](ai-video-editing/stages/standalone-clip-editing/references/dialogue-led.md). The [export checker](ai-video-editing/stages/review-handoff-delivery/references/export-checks.md) can compare separate dialogue and music tracks and flag changes to a Drive review copy. It runs locally. Actual playback and approval remain separate.
+
 The [workflow map](ai-video-editing/SKILL.md) opens eight production skills. Start at the stage your assignment needs. Set sources, voice, formats, approved graphics, review owners and delivery destinations in [one client profile](ai-video-editing/templates/client-profile.md). Keep the complete folder together when installing or updating. Leave client profiles and actual edits in your own project folder.
 
 For a playable example, [render the practice cut](ai-video-editing/references/tool-guide.md#run-a-neutral-picture-test). For a text-only first run, try the exercise below.

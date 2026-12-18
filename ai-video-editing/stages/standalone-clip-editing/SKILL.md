@@ -18,6 +18,10 @@ Use original-file IDs, in/out, clock and reviewed intervals. For a new shoot rev
 
 ## Shape the story and give execution a usable plan
 
+Use the [dialogue-led pass](references/dialogue-led.md) for interviews, teaching and sales videos. For every format, [plan the picture](references/visual-storytelling.md) the viewer will remember. For a split screen, check both actions, the text and the reaction together at viewing size. Keep the original framing when the second panel adds little.
+
+At each join check the sentence, who or what it refers to, cause and outcome, chronology, gesture and sound. Grade visibility and awkwardness separately from 1 to 5. A visible cut can feel natural. Repair clipped speech or changed meaning first. Cover awkward picture changes with action from the correct moment. Keep the reaction when it completes the story. On a narrow revision, check the requested change, neighboring beats and downstream returns while preserving the rest.
+
 - Pick the opener, essential setup, selected beats and ending. Preserve the speaker's words, attribution, qualifications and intended meaning. Pace for understanding and cadence. Keep useful pauses, reactions, uncertainty and personality.
 - Identify which beats are carried by dialogue, picture, sync sound or music. Check that proposed B-roll supports the meaning and preserves the actual time relationship. Note alternate clips and editor freedom where the assignment allows a choice.
 - When approved packaging promises a specific quote, scene or claim, record its must-keep source range and context in the assignment. Check that the exact story version delivers it. Escalate a genuine change to the promise or decision owner.
